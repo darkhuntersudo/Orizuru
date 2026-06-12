@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/d0ebbb6c-56a1-40c1-a2f0-133f3b183848" />
+<img src="https://github.com/user-attachments/assets/a78d69bf-267f-4a38-98ed-72cf44ef18b6" />
 
 # 🌸 Orizuru: QR Architect
 **Orizuru** is not just another QR generator—it’s where data meets digital nature. While most QR codes are static and utilitarian, Orizuru transforms your links, contact info, and data into fully customized brand assets, paired with a unique, procedurally generated **3D Blossom Tree**.
