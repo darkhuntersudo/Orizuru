@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'">
+<script>
+if (location.protocol === 'http:' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
+  location.replace('https:' + location.href.slice(location.protocol.length));
+}
+</script>
+<title>404 — Stamp Not Found | Orizuru</title>
+<meta name="title" content="404 — Stamp Not Found | Orizuru">
+<meta name="description" content="This Orizuru page couldn’t be found. Head back to the studio to create scannable art QR stamps and 3D pixel trees right in your browser.">
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Orizuru">
+<meta property="og:title" content="404 — Stamp Not Found | Orizuru">
+<meta property="og:description" content="This Orizuru page couldn’t be found. Head back to create art QR stamps and 3D pixel trees.">
+<meta property="og:image" content="/og-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="404 — Stamp Not Found | Orizuru">
+<meta name="twitter:description" content="This Orizuru page couldn’t be found. Head back to create art QR stamps and 3D pixel trees.">
+<meta name="twitter:image" content="/og-preview.png">
+<link rel="image_src" href="/og-preview.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?v=2">
+<link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg?v=2">
+<link rel="apple-touch-icon" href="/favicon.svg?v=2">
+<meta name="theme-color" content="#f2f4f7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f2f4f7;
+  --ink: #141517;
+  --soft: #625b6d;
+  --panel: #ffffff;
+  --well: #e7ebf3;
+  --dotc: rgba(20, 21, 23, 0.13);
+  --pink: #0030cf;
+  --display: 'Bagel Fat One', 'Inter', system-ui, sans-serif;
+  --serif: 'Fraunces', Georgia, serif;
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --ease-pop: cubic-bezier(0.22, 1.25, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  min-height: 100vh; min-height: 100svh;
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--dotc) 1.5px, transparent 1.5px);
+  background-size: 20px 20px;
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+}
+.card {
+  width: min(540px, 100%);
+  background: var(--panel);
+  border: 2.5px solid var(--ink);
+  border-radius: 28px;
+  box-shadow: 7px 7px 0 var(--ink);
+  padding: clamp(28px, 5vw, 44px) clamp(22px, 5vw, 38px);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  animation: popCard 0.42s var(--ease-pop) both;
+}
+@keyframes popCard {
+  from { opacity: 0; transform: translateY(14px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.logo-mark {
+  width: 72px; height: 72px;
+  transform: rotate(-8deg);
+  filter: drop-shadow(3px 4px 0 var(--ink));
+  transition: transform 0.28s var(--ease-pop);
+}
+.card:hover .logo-mark { transform: rotate(0deg) scale(1.06); }
+.code {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--well);
+  color: var(--pink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+h1 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(32px, 6vw, 46px);
+  line-height: 1.05;
+  letter-spacing: -0.4px;
+}
+.sub {
+  font-family: var(--serif);
+  font-size: clamp(16px, 2.5vw, 19px);
+  font-weight: 600;
+  color: var(--pink);
+  margin-top: -6px;
+}
+p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--soft);
+  max-width: 38ch;
+  font-weight: 500;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 20px;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  font-size: 14.5px;
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--bg);
+  box-shadow: 3px 3px 0 var(--ink);
+  white-space: nowrap;
+  transition: transform 0.16s var(--ease-pop), box-shadow 0.16s var(--ease-out), background-color 0.16s var(--ease-out);
+}
+.btn.hot {
+  background: var(--pink);
+  color: var(--bg);
+}
+.btn:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); }
+.btn:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--ink); }
+.btn:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+.meta {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--soft);
+  margin-top: 4px;
+}
+.meta a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+</style>
+</head>
+<body>
+  <main class="card" role="main">
+    <svg class="logo-mark" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+      <defs>
+        <path id="logo-stamp-shape" d="M12 6 H17 A2.8 2.8 0 0 0 22.6 6 H29.2 A2.8 2.8 0 0 0 34.8 6 H41.4 A2.8 2.8 0 0 0 47 6 H52 A4 4 0 0 1 56 10 V15 A2.8 2.8 0 0 0 56 20.6 V27.2 A2.8 2.8 0 0 0 56 32.8 V39.4 A2.8 2.8 0 0 0 56 45 V50 A4 4 0 0 1 52 54 H47 A2.8 2.8 0 0 0 41.4 54 H34.8 A2.8 2.8 0 0 0 29.2 54 H22.6 A2.8 2.8 0 0 0 17 54 H12 A4 4 0 0 1 8 50 V45 A2.8 2.8 0 0 0 8 39.4 V32.8 A2.8 2.8 0 0 0 8 27.2 V20.6 A2.8 2.8 0 0 0 8 15 V10 A4 4 0 0 1 12 6 Z"/>
+      </defs>
+      <g transform="translate(-2 0)">
+        <use href="#logo-stamp-shape" fill="#0030cf" stroke="#141517" stroke-width="2.6" stroke-linejoin="round"/>
+        <rect x="15" y="13" width="34" height="34" rx="5" fill="#ffffff" stroke="#141517" stroke-width="2.4"/>
+        <path d="M30 31 L24.5 17.5 L36.5 24.5 Z" fill="#0030cf" stroke="#141517" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M27.5 32 L18.5 27 L23.5 35.8 Z" fill="#141517"/>
+        <path d="M35.5 29.8 L42.2 20 L46.2 22.8 L42.5 24.2 L38.8 33.4 Z" fill="#141517"/>
+        <path d="M20.5 38.2 L31.2 26.8 L41 30.6 L32.6 42 L29 36.4 Z" fill="#141517" stroke="#141517" stroke-width="0.9" stroke-linejoin="round"/>
+        <path d="M29.8 34 L38.8 30.6" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+    </svg>
+    <span class="code">Error 404</span>
+    <h1>Stamp not found</h1>
+    <div class="sub">boring 404, not anymore</div>
+    <p>That link didn’t match any page on Orizuru. Jump back to the studio to design scannable art QR stamps and 3D pixel trees.</p>
+    <div class="actions">
+      <a class="btn hot" href="/">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Back to Orizuru
+      </a>
+      <a class="btn" href="https://github.com/darkhuntersudo" target="_blank" rel="noopener noreferrer">
+        GitHub
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+      </a>
+    </div>
+    <p class="meta">Everything runs privately in your browser · Built by <a href="https://github.com/darkhuntersudo" target="_blank" rel="noopener noreferrer">Shashank Mishra</a></p>
+  </main>
+</body>
+</html>

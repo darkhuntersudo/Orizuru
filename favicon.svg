@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <path id="stamp" d="M12 6 H17 A2.8 2.8 0 0 0 22.6 6 H29.2 A2.8 2.8 0 0 0 34.8 6 H41.4 A2.8 2.8 0 0 0 47 6 H52 A4 4 0 0 1 56 10 V15 A2.8 2.8 0 0 0 56 20.6 V27.2 A2.8 2.8 0 0 0 56 32.8 V39.4 A2.8 2.8 0 0 0 56 45 V50 A4 4 0 0 1 52 54 H47 A2.8 2.8 0 0 0 41.4 54 H34.8 A2.8 2.8 0 0 0 29.2 54 H22.6 A2.8 2.8 0 0 0 17 54 H12 A4 4 0 0 1 8 50 V45 A2.8 2.8 0 0 0 8 39.4 V32.8 A2.8 2.8 0 0 0 8 27.2 V20.6 A2.8 2.8 0 0 0 8 15 V10 A4 4 0 0 1 12 6 Z"/>
+  </defs>
+  <g transform="translate(32 32) rotate(-7) translate(-32 -30)">
+    <!-- Hard offset stamp shadow -->
+    <use href="#stamp" transform="translate(2.5 3.5)" fill="#141517"/>
+    <!-- Cobalt #0030cf scalloped stamp frame -->
+    <use href="#stamp" fill="#0030cf" stroke="#141517" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Pure white inner stamp window -->
+    <rect x="15" y="13" width="34" height="34" rx="5" fill="#ffffff" stroke="#141517" stroke-width="2.6"/>
+    <!-- Crisp multi-facet origami crane (Orizuru), sized bold for 16px/32px tabs -->
+    <path d="M30 31 L24.5 17.5 L36.5 24.5 Z" fill="#0030cf" stroke="#141517" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M27.5 32 L18.5 27 L23.5 35.8 Z" fill="#141517"/>
+    <path d="M35.5 29.8 L42.2 20 L46.2 22.8 L42.5 24.2 L38.8 33.4 Z" fill="#141517"/>
+    <path d="M20.5 38.2 L31.2 26.8 L41 30.6 L32.6 42 L29 36.4 Z" fill="#141517" stroke="#141517" stroke-width="0.9" stroke-linejoin="round"/>
+    <path d="M29.8 34 L38.8 30.6" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

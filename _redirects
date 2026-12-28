@@ -1,0 +1,5 @@
+# Force HTTPS on production hosts (Netlify)
+http://* https://:splat 301!
+
+# Custom 404 page for unknown routes
+/* /404.html 404
