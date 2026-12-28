@@ -55,6 +55,7 @@ Experience the growth algorithm in real-time. Customize your code and watch your
 
 * [Orizuru Website](https://orizuru.netlify.app/)
 
+
 **Note:** For the best experience (smooth animations, accurate canvas rendering, and optimal 3D WebGL performance), please use a Chromium-based browser such as Google Chrome, Arc, Dia, Brave, or Microsoft Edge with hardware acceleration enabled.
 
 ## 🎨 Usage
@@ -63,4 +64,5 @@ Experience the growth algorithm in real-time. Customize your code and watch your
  3. **Check Scanability:** Keep an eye on the live scalability meter to ensure strong contrast.
  4. **Explore in 3D:** Flip the bottom toggle to 3D Tree to inspect your procedural voxel tree and switch species..
  5. **Export:** Download as PNG, SVG, Print-ready PDF sheet, STL, OBJ, or a 360° GIF.
-
+    
+**Disclaimer:** Built with a little help from AI while coding and writing the docs. Everything in here has been tested, tweaked, and put together by me.
